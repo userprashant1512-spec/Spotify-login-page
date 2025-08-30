@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotify Login</title>
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      height: 100vh;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Spotify Logo */
+    .logo {
+      width: 100px;
+      margin-bottom: 20px;
+    }
+
+    /* Heading */
+    h1 {
+      margin: 10px 0 30px;
+      font-size: 24px;
+    }
+
+    /* Input Container */
+    .input-container {
+      position: relative;
+      width: 300px;
+      margin-top: 10px;
+    }
+
+    /* Icons inside buttons */
+    .input-container img {
+      position: absolute;
+      top: 50%;
+      left: 12px;
+      transform: translateY(-50%);
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+    }
+
+    /* Social Buttons */
+    .input-container input[type="button"] {
+      width: 100%;
+      padding: 12px 12px 12px 45px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 25px;
+      background-color: black;
+      color: white;
+      outline: none;
+      transition: 0.3s;
+      box-sizing: border-box;
+      cursor: pointer;
+    }
+
+    /* Phone Button */
+    .phone-btn {
+      width: 100%;
+      padding: 12px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 25px;
+      background-color: black;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 10px;
+    }
+
+    .phone-btn:hover {
+      border-color: #1DB954;
+    }
+
+    /* Email Input */
+    .email-input {
+      width: 100%;
+      padding: 12px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 25px;
+      background-color: black;
+      color: white;
+      margin-top: 5px;
+      box-sizing: border-box;
+    }
+
+    /* Spotify Green Continue Button */
+    .green-btn {
+      background-color: #1DB954;
+      color: black;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 12px;
+      padding: 12px;
+      border-radius: 25px;
+      width: 100%;
+      transition: 0.3s;
+    }
+
+    .green-btn:hover {
+      background-color: #1ed760;
+    }
+
+    /* Placeholder Color */
+    .input-container input::placeholder {
+      color: #aaa;
+    }
+
+    
+    label {
+      display: block;
+      text-align: left;
+      margin: 15px 0 5px;
+      font-size: 14px;
+      color: #ccc;
+    }
+
+  
+    hr {
+      margin: 15px 0;
+      border: 0.5px solid #333;
+    }
+
+    
+    a {
+      text-decoration: none;
+    }
+    button{
+      border-radius: 50px;
+      border-color: black;
+      border-width: 0px;
+      color: white;
+      background-color: green;
+      margin-top: 20px;
+      height: 50px;
+      width: 300px;
+
+    }
+  </style>
+</head>
+
+<body>
+  
+  <img src="https://w0.peakpx.com/wallpaper/601/350/HD-wallpaper-spotify-black-white.jpg" alt="Spotify" class="logo" />
+
+
+  <h1>Log in to Spotify</h1>
+
+  
+  <div class="input-container">
+    <img
+      src="https://static.vecteezy.com/system/resources/previews/021/496/096/non_2x/google-symbol-logo-design-illustration-with-black-background-free-vector.jpg"
+      alt="Google" />
+    <a href="https://www.google.com/">
+      <input type="button" value="Continue with Google" />
+    </a>
+  </div>
+
+  
+  <div class="input-container">
+    <img src="https://i.pinimg.com/564x/00/65/f6/0065f63eaba18602b4e59c886c0ebcc6.jpg" alt="Facebook" />
+    <a href="https://www.facebook.com/">
+      <input type="button" value="Continue with Facebook" />
+    </a>
+  </div>
+
+  
+  <div class="input-container">
+    <img src="https://i.pinimg.com/736x/68/aa/da/68aada71e3c8a4c244b62606039e9e2f.jpg" alt="Apple" />
+    <input type="button" value="Continue with Apple" />
+  </div>
+
+  <div class="input-container">
+    <button class="phone-btn">Continue with phone number</button>
+    <hr>
+    <label>Email or username</label>
+    <input type="email" placeholder="Email or username" class="email-input" />
+    <a href="https://open.spotify.com/"><button>Continue</button></a>
+  </div>
+</body>
+
+</html>
